@@ -1,0 +1,1242 @@
+# MASTER PRODUCT DEVELOPMENT PROMPT
+## Build FINVERSE – The Complete Practical Finance Learning & Simulation Platform
+
+Act as a world-class product architect, senior full-stack engineer, UI/UX designer, financial education specialist, instructional designer, gamification expert, and fintech simulation developer.
+
+Your task is to design and build a premium, professional, responsive, full-stack web application named **FINVERSE – The World of Practical Finance**.
+
+### 1. PRODUCT VISION
+
+FINVERSE is an all-in-one practical finance education ecosystem.
+
+The platform must enable anyone, regardless of educational background, to learn finance from absolute beginner level to advanced MBA, CFA, CA, FRM, investment banking, corporate finance, and CFO-level concepts.
+
+The platform must not behave like a traditional video-based learning website.
+
+It must combine:
+
+1. Structured academic learning.
+2. Practical exercises and assignments.
+3. Interactive financial calculators.
+4. Real-world company analysis.
+5. Stock market simulation.
+6. Business management simulation games.
+7. Financial modelling laboratories.
+8. Timed quizzes and examinations.
+9. AI-powered personalized learning.
+10. Career development and professional certifications.
+
+The core philosophy is:
+
+**Learn → Understand → Practice → Apply → Analyze → Master.**
+
+The application should feel like a combination of a premium business school, financial research terminal, interactive learning platform, and financial simulation game.
+
+---
+
+### 2. BRAND IDENTITY
+
+Brand name: FINVERSE
+
+Tagline: Learn Finance. Practice Finance. Master Finance.
+
+Brand positioning:
+A global practical finance education platform for students, professionals, and business leaders.
+
+Design principles:
+- Premium and professional.
+- Minimalist and modern.
+- White background as the primary background.
+- Black/dark charcoal text.
+- Subtle green for positive financial indicators.
+- Red for negative indicators.
+- Blue for primary interactions.
+- Light grey cards and dividers.
+- Professional typography.
+- Consistent spacing.
+- Clean financial charts and tables.
+
+Avoid:
+- Excessive gradients.
+- Overly colourful layouts.
+- Cartoonish interfaces.
+- Unnecessary animations.
+- Cluttered dashboards.
+- Generic template-style design.
+
+The experience must be comparable in quality to modern SaaS products, business intelligence applications, and professional financial platforms.
+
+---
+
+### 3. APPLICATION STRUCTURE AND NAVIGATION
+
+Create a collapsible hamburger sidebar navigation.
+
+The sidebar must expand and collapse smoothly.
+
+On desktop, use a fixed or collapsible left sidebar.
+
+On mobile, use a slide-in navigation drawer.
+
+Sidebar navigation:
+
+1. Dashboard
+2. Explore Courses
+3. Learning Paths
+4. My Learning
+5. Accounting Lab
+6. Financial Modelling Lab
+7. Stock Market Simulator
+8. Investment Lab
+9. Company Analysis
+10. Business Simulation
+11. Banking & Investment Banking
+12. Personal Finance
+13. Quizzes & Exams
+14. Case Studies
+15. Finance Arena
+16. AI Finance Tutor
+17. Career Centre
+18. Community
+19. Certificates
+20. Settings
+
+The sidebar should support nested expandable categories.
+
+Include:
+- User profile.
+- Search bar.
+- Notifications.
+- Language selector.
+- Learning progress.
+- Theme selector.
+- Help centre.
+
+Top navigation should be minimal and clean.
+
+---
+
+### 4. USER ONBOARDING AND PERSONALIZATION
+
+Create an onboarding process for new users.
+
+Ask the user to select:
+
+Educational background:
+- School student.
+- Commerce student.
+- Science student.
+- Arts student.
+- B.Com student.
+- BBA student.
+- MBA student.
+- CA student.
+- CFA candidate.
+- Finance professional.
+- Non-finance professional.
+- Business owner.
+- Other.
+
+Experience level:
+- Complete beginner.
+- Basic knowledge.
+- Intermediate.
+- Advanced.
+- Professional.
+
+Learning objectives:
+- Understand basic finance.
+- Learn accounting.
+- Prepare for professional examinations.
+- Learn stock market investing.
+- Become a financial analyst.
+- Enter investment banking.
+- Learn financial modelling.
+- Become a corporate finance professional.
+- Become a finance manager.
+- Develop CFO-level capabilities.
+- Manage personal finances.
+
+Preferred language:
+- English.
+- Hinglish.
+- Hindi.
+
+Daily learning goal:
+- 15 minutes.
+- 30 minutes.
+- 45 minutes.
+- 60 minutes.
+- 90 minutes.
+
+Based on these choices, automatically recommend an appropriate learning roadmap.
+
+Allow users to change all preferences later.
+
+---
+
+### 5. COMPLETE ACADEMIC CURRICULUM
+
+Create a comprehensive curriculum engine.
+
+Organize content using:
+
+Education Level → Qualification → Subject → Module → Chapter → Topic → Subtopic → Lesson → Practical Exercise → Quiz → Assessment.
+
+Every learning item should have its own page, progress status, prerequisites, and learning outcomes.
+
+CURRICULUM A: SCHOOL-LEVEL COMMERCE
+
+Class 11:
+- Introduction to Financial Accounting.
+- Theory Base of Accounting.
+- Recording of Transactions.
+- Journal.
+- Ledger.
+- Trial Balance.
+- Cash Book.
+- Bank Reconciliation Statement.
+- Depreciation.
+- Provisions and Reserves.
+- Bills of Exchange.
+- Rectification of Errors.
+- Financial Statements.
+- Introduction to Economics.
+- Statistics for Economics.
+- Business Studies.
+- Forms of Business Organisation.
+- Emerging Modes of Business.
+- Business Finance Basics.
+
+Class 12:
+- Accounting for Partnership Firms.
+- Admission of a Partner.
+- Retirement and Death of a Partner.
+- Dissolution of Partnership.
+- Accounting for Share Capital.
+- Issue of Debentures.
+- Financial Statements of Companies.
+- Financial Statement Analysis.
+- Accounting Ratios.
+- Cash Flow Statements.
+- Comparative Statements.
+- Common Size Statements.
+- Macroeconomics.
+- National Income.
+- Money and Banking.
+- Government Budget.
+- Balance of Payments.
+- Business Finance.
+- Marketing and Management.
+
+CURRICULUM B: UNDERGRADUATE
+
+B.Com:
+- Financial Accounting.
+- Corporate Accounting.
+- Cost Accounting.
+- Management Accounting.
+- Business Law.
+- Company Law.
+- Financial Management.
+- Business Economics.
+- Taxation.
+- GST.
+- Auditing.
+- Corporate Governance.
+- Banking and Insurance.
+- Business Statistics.
+- Financial Markets.
+- Entrepreneurship.
+
+BBA Finance:
+- Principles of Management.
+- Financial Accounting.
+- Managerial Economics.
+- Business Mathematics.
+- Business Statistics.
+- Corporate Finance.
+- Investment Management.
+- Financial Markets.
+- Banking Operations.
+- Risk Management.
+- Financial Modelling.
+- Business Research Methods.
+- Strategic Management.
+
+B.A./B.Sc. Economics:
+- Microeconomics.
+- Macroeconomics.
+- Mathematical Economics.
+- Econometrics.
+- Statistics.
+- International Economics.
+- Public Finance.
+- Development Economics.
+- Monetary Economics.
+- Financial Economics.
+
+CURRICULUM C: PROFESSIONAL QUALIFICATIONS
+
+Create separate learning pathways for:
+
+CA:
+- Foundation.
+- Intermediate.
+- Final.
+
+CMA:
+- Foundation.
+- Intermediate.
+- Final.
+
+CS:
+- Executive.
+- Professional.
+
+CFA:
+- Level I.
+- Level II.
+- Level III.
+
+FRM:
+- Part I.
+- Part II.
+
+ACCA:
+- Applied Knowledge.
+- Applied Skills.
+- Strategic Professional.
+
+CPA:
+- Financial Accounting and Reporting.
+- Auditing and Attestation.
+- Taxation and Regulation.
+- Discipline sections.
+
+CFP:
+- Financial Planning.
+- Investment Planning.
+- Retirement Planning.
+- Risk and Insurance Planning.
+- Tax and Estate Planning.
+
+NISM:
+- Securities Markets.
+- Mutual Funds.
+- Equity Derivatives.
+- Research Analysis.
+- Investment Adviser.
+- Portfolio Management.
+- Other relevant certification pathways.
+
+NCFM:
+- Capital Markets.
+- Derivatives.
+- Financial Markets.
+- Technical Analysis.
+
+CMT:
+- Technical Analysis.
+- Quantitative Methods.
+- Portfolio and Risk Applications.
+
+Important: Keep official syllabus versions, exam structures, and updates configurable through the admin panel. Do not falsely claim official accreditation or reproduce copyrighted exam materials.
+
+CURRICULUM D: POSTGRADUATE AND MBA FINANCE
+
+MBA Finance:
+- Financial Management.
+- Corporate Finance.
+- Financial Statement Analysis.
+- Investment Analysis.
+- Portfolio Management.
+- Security Analysis.
+- Derivatives.
+- Risk Management.
+- International Finance.
+- Mergers and Acquisitions.
+- Business Valuation.
+- Banking and Financial Services.
+- Treasury Management.
+- Financial Strategy.
+- Behavioural Finance.
+- Project Finance.
+- Private Equity.
+- Venture Capital.
+- Financial Modelling.
+- Management Control Systems.
+
+Advanced electives:
+- Advanced Corporate Valuation.
+- Structured Finance.
+- Credit Risk.
+- Market Risk.
+- Fixed Income Securities.
+- Alternative Investments.
+- Quantitative Finance.
+- Financial Econometrics.
+- Financial Regulation.
+- ESG and Sustainable Finance.
+
+CURRICULUM E: PROFESSIONAL SPECIALIZATIONS
+
+Create dedicated career-based learning tracks:
+
+1. Financial Analyst.
+2. Equity Research Analyst.
+3. Investment Banking Analyst.
+4. FP&A Analyst.
+5. Credit Analyst.
+6. Risk Analyst.
+7. Treasury Analyst.
+8. Portfolio Manager.
+9. Wealth Manager.
+10. Financial Controller.
+11. Corporate Finance Manager.
+12. Project Finance Specialist.
+13. M&A Professional.
+14. Private Equity Analyst.
+15. Venture Capital Analyst.
+16. CFO and Financial Leadership.
+
+Each pathway must contain beginner, intermediate, advanced, and expert-level modules.
+
+---
+
+### 6. UNIVERSAL LESSON EXPERIENCE
+
+Every topic must use a consistent learning structure.
+
+Each lesson must contain:
+
+1. Topic introduction.
+2. Why this topic matters.
+3. Learning objectives.
+4. Prerequisite concepts.
+5. Simple explanation.
+6. Detailed explanation.
+7. Real-world financial example.
+8. Indian business example.
+9. International business example.
+10. Relevant formulas.
+11. Step-by-step calculations.
+12. Interactive demonstration.
+13. Practical exercise.
+14. Mini case study.
+15. Knowledge-check questions.
+16. Topic quiz.
+17. Summary and revision notes.
+18. Additional reading.
+19. Advanced applications.
+20. Next recommended lesson.
+
+Add a difficulty indicator:
+- Beginner.
+- Elementary.
+- Intermediate.
+- Advanced.
+- Expert.
+
+Allow the learner to switch between:
+
+- Hinglish explanation.
+- English explanation.
+- Hindi explanation.
+
+Language switching must preserve the same educational depth, examples, calculations, and learning objectives.
+
+---
+
+### 7. QUIZ AND EXAMINATION ENGINE
+
+Develop a complete examination system.
+
+Quiz categories:
+- Topic-wise quiz.
+- Subtopic-wise quiz.
+- Chapter-wise quiz.
+- Subject-wise quiz.
+- Course-wise quiz.
+- Full-length examination.
+- Professional certification practice.
+- Random challenge.
+- Case-based assessment.
+- Numerical problem-solving.
+
+Question formats:
+- Single-choice MCQs.
+- Multiple-select questions.
+- True/False.
+- Numerical questions.
+- Fill in the blanks.
+- Match the following.
+- Assertion and Reason.
+- Case-study questions.
+- Financial statement interpretation.
+- Scenario-based decision-making.
+
+Quiz interface requirements:
+- Running countdown timer.
+- Question navigation panel.
+- Mark for review.
+- Previous and next buttons.
+- Question palette.
+- Attempted/unattempted status.
+- Automatic submission on timeout.
+- Submit confirmation.
+- Score calculation.
+- Negative marking where configured.
+- Randomized question order where appropriate.
+
+After submission, show:
+- Total marks.
+- Marks obtained.
+- Percentage.
+- Correct answers.
+- Incorrect answers.
+- Unattempted questions.
+- Time taken.
+- Average time per question.
+- Detailed explanation.
+- Step-by-step numerical solution.
+- Topic-wise performance.
+- Weak areas.
+- Recommended revision lessons.
+
+Provide multiple difficulty levels.
+
+Never reveal the answer before the user submits the quiz, except when the user explicitly selects practice mode with instant feedback.
+
+---
+
+### 8. ACCOUNTING PRACTICE LAB
+
+Build an interactive accounting environment.
+
+Include:
+
+- Journal Entry Simulator.
+- Ledger Posting.
+- Trial Balance Generator.
+- Cash Book.
+- Bank Reconciliation.
+- Depreciation Calculator.
+- Inventory Valuation.
+- Cost Sheet Preparation.
+- Manufacturing Account.
+- Trading Account.
+- Profit and Loss Statement.
+- Balance Sheet Generator.
+- Cash Flow Statement.
+- Ratio Analysis.
+
+Users should enter their own financial transactions.
+
+The platform should automatically calculate the resulting balances and validate accounting equations.
+
+Provide realistic exercises involving Indian businesses.
+
+Example:
+
+A company purchases machinery for ₹5,00,000, pays ₹1,00,000 immediately, and records the remaining amount as payable.
+
+Ask the learner to:
+- Identify accounts.
+- Select debit and credit.
+- Prepare journal entries.
+- Update ledger accounts.
+- Understand the balance sheet impact.
+
+Provide hints without immediately revealing the answer.
+
+---
+
+### 9. FINANCIAL MODELLING STUDIO
+
+Build an interactive financial modelling workspace.
+
+Modules:
+
+- Excel Fundamentals for Finance.
+- Advanced Excel.
+- Financial Functions.
+- Forecasting.
+- Revenue Modelling.
+- Cost Modelling.
+- Working Capital Modelling.
+- Three-Statement Financial Modelling.
+- Integrated Financial Statements.
+- DCF Valuation.
+- Comparable Company Analysis.
+- Precedent Transactions.
+- LBO Modelling.
+- Merger Model.
+- Sensitivity Analysis.
+- Scenario Analysis.
+- Budgeting and Forecasting.
+- NPV and IRR.
+- Break-even Analysis.
+- Capital Budgeting.
+
+Include editable spreadsheet-style grids.
+
+Users must be able to:
+- Enter financial assumptions.
+- Modify revenue growth.
+- Modify expenses.
+- Change tax rates.
+- Modify working capital.
+- Change discount rates.
+- Change terminal growth rates.
+- Generate projected statements.
+- Observe how assumptions affect valuation.
+
+Display formulas and explain each calculation.
+
+Support exporting completed models when technically available.
+
+---
+
+### 10. STOCK MARKET SIMULATOR
+
+Build a realistic paper-trading environment.
+
+Provide virtual starting capital, for example ₹10,00,000.
+
+Users should be able to:
+
+- Search listed companies.
+- View simulated stock prices.
+- Create watchlists.
+- Buy virtual shares.
+- Sell virtual shares.
+- Place market orders.
+- Place limit orders.
+- Track holdings.
+- Calculate average purchase price.
+- View realized and unrealized P&L.
+- Track portfolio allocation.
+- Compare portfolio performance.
+- View transaction history.
+
+Add:
+- Equity investing.
+- ETF investing.
+- Mutual fund simulations.
+- Bond investment simulations.
+- Portfolio diversification.
+- Risk and return analysis.
+
+Include educational missions:
+
+Mission 1: Build your first portfolio.
+
+Mission 2: Understand market capitalization.
+
+Mission 3: Identify undervalued companies.
+
+Mission 4: Build a diversified portfolio.
+
+Mission 5: Manage a market downturn.
+
+Mission 6: Compare two companies.
+
+Mission 7: Understand risk-adjusted returns.
+
+Use historical market datasets or clearly labelled simulated data.
+
+Do not fabricate live prices or imply that paper trading is real execution.
+
+Include a prominent educational disclaimer. Do not connect to brokerage accounts or execute real trades.
+
+---
+
+### 11. COMPANY ANALYSIS LAB
+
+Create a professional company analysis environment.
+
+Users should select a company and analyze:
+
+- Company overview.
+- Business model.
+- Revenue segments.
+- Revenue growth.
+- Operating expenses.
+- EBITDA.
+- EBIT.
+- PAT.
+- Assets.
+- Liabilities.
+- Shareholders' equity.
+- Operating cash flow.
+- Investing cash flow.
+- Financing cash flow.
+- Debt-to-equity ratio.
+- Current ratio.
+- ROE.
+- ROCE.
+- ROA.
+- EPS.
+- P/E.
+- P/B.
+- EV/EBITDA.
+- Free Cash Flow.
+
+Include:
+- Annual report reading exercises.
+- Financial statement comparison.
+- Peer comparison.
+- Historical trend analysis.
+- Fundamental analysis.
+- Valuation exercises.
+- Investment thesis writing.
+
+Start with fictional companies and sample datasets. Integrate verified real-world company data through authorized APIs when available.
+
+---
+
+### 12. BUSINESS SIMULATION GAME
+
+Create a game called BUILD YOUR COMPANY.
+
+The learner becomes the founder and CEO of a virtual company.
+
+Start with:
+- Initial capital of ₹50,00,000.
+- A virtual business idea.
+- A small team.
+- Limited resources.
+
+The player makes decisions regarding:
+
+- Business model.
+- Product pricing.
+- Hiring.
+- Salaries.
+- Marketing expenditure.
+- Sales strategy.
+- Production.
+- Inventory.
+- Operating expenses.
+- Loans.
+- Equity funding.
+- Cash flow.
+- Profitability.
+- Expansion.
+
+Every decision must affect the company's financial statements.
+
+Introduce random business scenarios:
+- Sales decline.
+- Raw material price increase.
+- Competitor enters the market.
+- Customer defaults.
+- Interest rates increase.
+- Investor offers funding.
+- Cash flow crisis.
+- Unexpected operating expense.
+
+Show how each decision affects:
+- Revenue.
+- Gross profit.
+- EBITDA.
+- Net profit.
+- Cash balance.
+- Debt.
+- Company valuation.
+
+Create different difficulty levels.
+
+Allow users to restart and compare different strategies.
+
+Include a final company performance report.
+
+---
+
+### 13. INVESTMENT BANKING AND M&A SIMULATOR
+
+Build practical transaction simulations.
+
+Include:
+
+- Financial due diligence.
+- Company valuation.
+- DCF analysis.
+- Comparable company analysis.
+- Deal structuring.
+- Equity financing.
+- Debt financing.
+- M&A transactions.
+- Merger consequences.
+- Accretion and dilution.
+- LBO transaction.
+- Investment banking pitchbook preparation.
+
+Provide fictional transaction cases.
+
+Example:
+
+Company A wants to acquire Company B.
+
+The user must:
+1. Analyze Company B.
+2. Estimate enterprise value.
+3. Calculate equity value.
+4. Determine financing requirements.
+5. Evaluate transaction synergies.
+6. Prepare an acquisition recommendation.
+7. Present a professional investment memo.
+
+---
+
+### 14. PERSONAL FINANCE SIMULATOR
+
+Create interactive tools for:
+
+- Monthly budgeting.
+- Savings planning.
+- Loan EMI.
+- Loan amortization.
+- Credit card interest.
+- Compound interest.
+- SIP calculator.
+- Mutual fund return scenarios.
+- Retirement planning.
+- Inflation calculator.
+- Tax planning.
+- Insurance needs.
+- Net worth tracking.
+
+Include Indian financial examples.
+
+Allow users to understand the long-term consequences of financial decisions.
+
+Clearly distinguish educational estimates from professional tax or investment advice.
+
+---
+
+### 15. FINANCE ARENA AND GAMIFICATION
+
+Create a dedicated gaming system.
+
+Features:
+
+- XP points.
+- Learning streaks.
+- Daily challenges.
+- Weekly missions.
+- Monthly competitions.
+- Badges.
+- Achievement certificates.
+- Leaderboards.
+- Skill levels.
+- Course completion rewards.
+
+Possible achievement levels:
+
+1. Finance Explorer.
+2. Accounting Apprentice.
+3. Finance Analyst.
+4. Investment Strategist.
+5. Valuation Specialist.
+6. Corporate Finance Expert.
+7. Finance Master.
+
+Add daily challenges such as:
+
+- Solve five accounting entries.
+- Analyze one financial ratio.
+- Complete a 10-question quiz.
+- Calculate an NPV.
+- Identify a company's revenue growth.
+- Build a small portfolio.
+
+Rewards must encourage genuine learning rather than merely clicking through content.
+
+---
+
+### 16. AI FINANCE TUTOR
+
+Create an AI-powered finance learning assistant.
+
+It should:
+
+- Explain complex concepts in simple language.
+- Switch between English and Hinglish.
+- Provide step-by-step numerical solutions.
+- Generate practice questions.
+- Create revision notes.
+- Explain incorrect quiz answers.
+- Identify knowledge gaps.
+- Recommend the next lesson.
+- Provide real-world examples.
+- Generate case-based exercises.
+
+The AI tutor should adapt its explanations to the user's educational level.
+
+Example:
+
+A Class 11 student should receive a simple explanation.
+
+An MBA Finance student should receive a managerial and analytical explanation.
+
+A finance professional should receive an advanced industry-oriented explanation.
+
+The AI must not invent financial data, regulatory rules, or official syllabus information.
+
+---
+
+### 17. CAREER DEVELOPMENT CENTRE
+
+Create job-oriented learning paths.
+
+Roles:
+- Financial Analyst.
+- Business Analyst.
+- Investment Banking Analyst.
+- Equity Research Analyst.
+- Credit Analyst.
+- FP&A Analyst.
+- Risk Analyst.
+- Corporate Finance Analyst.
+- Treasury Analyst.
+- Portfolio Analyst.
+- Finance Manager.
+- CFO.
+
+For each role, include:
+- Required skills.
+- Prerequisite knowledge.
+- Learning roadmap.
+- Practical projects.
+- Portfolio-building assignments.
+- Interview questions.
+- Case study exercises.
+- Mock interviews.
+- Professional communication exercises.
+
+Allow users to generate a skill competency report.
+
+---
+
+### 18. USER DASHBOARD
+
+Create a personalized dashboard with:
+
+- Welcome message.
+- Current learning pathway.
+- Continue learning.
+- Daily learning goal.
+- Learning streak.
+- Overall completion percentage.
+- Total study hours.
+- Quiz performance.
+- Skill proficiency.
+- Recent activities.
+- Upcoming assessments.
+- Recommended courses.
+- Active simulations.
+- Earned badges.
+- Certificates.
+
+Use professional data visualization charts.
+
+All metrics must reflect actual stored user activity, not static demo numbers.
+
+---
+
+### 19. ADMINISTRATOR PANEL
+
+Create a separate admin interface.
+
+Administrators should manage:
+
+- Users.
+- Courses.
+- Subjects.
+- Modules.
+- Chapters.
+- Lessons.
+- Quizzes.
+- Question banks.
+- Answers.
+- Explanations.
+- Simulations.
+- Case studies.
+- Learning paths.
+- Certificates.
+- Languages.
+- Announcements.
+- User progress.
+- Reports.
+- Roles and permissions.
+
+Support content creation and editing without changing application code.
+
+Include draft, review, published, and archived content states.
+
+Support CSV or spreadsheet-based bulk question import where feasible.
+
+---
+
+### 20. TECHNOLOGY AND ARCHITECTURE
+
+Use a modern scalable technology stack.
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Modern component architecture.
+- Responsive design.
+
+Backend:
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Storage.
+- Cloud Functions where required.
+
+AI:
+- Gemini API through secure server-side integration.
+- Context-aware finance tutor.
+- Personalized content recommendations.
+
+Charts:
+- Recharts or an equivalent charting library.
+
+Financial calculations:
+- Use reliable calculation functions.
+- Validate numerical inputs.
+- Avoid relying on AI-generated arithmetic for core financial computations.
+
+Security:
+- Authentication.
+- Role-based authorization.
+- Secure API key management.
+- Firestore security rules.
+- Input validation.
+- Rate limiting.
+- User data privacy.
+
+Never expose API keys in frontend code.
+
+Keep modules separate and maintainable.
+
+Use reusable components.
+
+---
+
+### 21. DATABASE DESIGN
+
+Create a scalable data structure for:
+
+Users:
+- User ID.
+- Name.
+- Email.
+- Education background.
+- Experience level.
+- Language preference.
+- Learning goals.
+
+Courses:
+- Course ID.
+- Title.
+- Description.
+- Education level.
+- Qualification.
+- Difficulty.
+- Prerequisites.
+
+Subjects:
+- Subject ID.
+- Course ID.
+- Subject name.
+
+Chapters:
+- Chapter ID.
+- Subject ID.
+- Chapter name.
+- Sequence.
+
+Lessons:
+- Lesson ID.
+- Chapter ID.
+- Topic.
+- Hinglish content.
+- English content.
+- Hindi content.
+- Difficulty.
+- Learning objectives.
+
+Questions:
+- Question ID.
+- Lesson ID.
+- Question type.
+- Options.
+- Correct answer.
+- Explanation.
+- Difficulty.
+- Marks.
+- Time allocation.
+
+Assessments:
+- Assessment ID.
+- User ID.
+- Questions.
+- Score.
+- Time taken.
+- Completion status.
+
+Progress:
+- User ID.
+- Course ID.
+- Lesson completion.
+- Quiz results.
+- Learning streak.
+
+Simulations:
+- Simulation ID.
+- User ID.
+- Starting capital.
+- Transactions.
+- Decisions.
+- Financial outcomes.
+
+Certificates:
+- Certificate ID.
+- User ID.
+- Course ID.
+- Completion date.
+- Verification ID.
+
+---
+
+### 22. RESPONSIVE DESIGN
+
+The application must work smoothly on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Use a white-first design system.
+
+Ensure:
+- Consistent typography.
+- Accessible colour contrast.
+- Clear visual hierarchy.
+- Proper loading states.
+- Empty states.
+- Error messages.
+- Success feedback.
+- Skeleton loaders.
+- Smooth transitions.
+
+Charts and financial tables must be readable on mobile.
+
+---
+
+### 23. CONTENT QUALITY AND EDUCATIONAL INTEGRITY
+
+Do not create a website with empty course cards or placeholder buttons.
+
+Build a working foundational experience.
+
+For every implemented topic, provide:
+- Actual educational content.
+- At least one practical example.
+- At least one exercise.
+- A question bank.
+- Detailed answer explanations.
+
+For unimplemented topics, clearly show a coming-soon or content-development state.
+
+Do not falsely claim that all qualifications or courses are officially accredited.
+
+Use original educational content and appropriately licensed resources.
+
+Keep a source and version field for curriculum mapping.
+
+---
+
+### 24. IMPLEMENTATION PRIORITY
+
+Develop the platform in phases.
+
+Phase 1 – Core Product:
+- Landing page.
+- Authentication.
+- Onboarding.
+- User dashboard.
+- Course navigation.
+- Curriculum engine.
+- Learning lessons.
+- Hinglish/English switching.
+- Quiz engine.
+- Progress tracking.
+
+Phase 2 – Practical Finance:
+- Accounting Lab.
+- Financial calculators.
+- Company Analysis Lab.
+- Financial Modelling Studio.
+- Case Studies.
+
+Phase 3 – Simulation:
+- Stock Market Simulator.
+- Portfolio Manager.
+- Business Simulation Game.
+- Investment Banking Simulator.
+
+Phase 4 – Intelligence:
+- AI Finance Tutor.
+- Personalized learning recommendations.
+- Career Centre.
+- Skill assessment.
+
+Phase 5 – Ecosystem:
+- Community.
+- Leaderboards.
+- Certificates.
+- Admin content management.
+- Advanced analytics.
+
+---
+
+### 25. FINAL EXECUTION INSTRUCTIONS
+
+Do not just generate a static homepage or a UI prototype.
+
+Build an actual functional application with working navigation, meaningful user interactions, persistent data, functional quizzes, interactive calculators, and realistic simulations.
+
+Start by generating the complete application shell, design system, responsive sidebar, dashboard, authentication flow, and core learning experience.
+
+Use realistic sample content to demonstrate the product.
+
+Prioritize functionality over decorative effects.
+
+Do not implement all 20+ qualifications as empty course cards. Build a reusable curriculum engine that allows every qualification and chapter to be added systematically.
+
+If the complete application exceeds the scope of one generation, implement Phase 1 fully and keep the architecture ready for the remaining phases.
+
+Before completing, test:
+- Navigation.
+- Mobile responsiveness.
+- Authentication.
+- Course selection.
+- Lesson navigation.
+- Language switching.
+- Quiz submission.
+- Timer functionality.
+- Score calculation.
+- Progress persistence.
+- Calculator accuracy.
+- Simulation calculations.
+- Admin permissions.
+
+The final result should look and behave like a premium global finance education SaaS platform.
+
+**FINVERSE should make finance practical, interactive, understandable, measurable, and accessible to everyone.**
