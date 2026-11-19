@@ -44,7 +44,8 @@ export type NavSectionId =
   | 'nism-15-learn'
   | 'nism-15-practice'
   | 'nism-15-exam'
-  | 'nism-15-lab';
+  | 'nism-15-lab'
+  | 'workspace-hub';
 
 export interface UserProfile {
   userId: string;

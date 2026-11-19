@@ -2,6 +2,7 @@
 
 import React, { createContext, useContext, useEffect, useState, useCallback, useRef } from 'react';
 import {
+  GoogleAuthProvider,
   User,
   onAuthStateChanged,
   signInWithPopup,
@@ -29,6 +30,8 @@ import {
   OperationType,
   handleFirestoreError,
   testFirestoreConnection,
+  setWorkspaceAccessToken,
+  clearWorkspaceAccessToken,
 } from '@/lib/firebase';
 import {
   AssessmentAttemptRecord,
@@ -95,6 +98,8 @@ interface FinverseContextValue {
   toggleTheme: () => void;
   language: LanguageOption;
   setLanguage: (lang: LanguageOption) => Promise<void>;
+  workspaceAccessToken: string | null;
+  connectGoogleWorkspace: () => Promise<string | null>;
   signInWithGoogle: () => Promise<void>;
   signOutUser: () => Promise<void>;
   saveOnboarding: (data: {
@@ -151,6 +156,7 @@ export function FinverseProvider({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const [guestLanguage, setGuestLanguage] = useState<LanguageOption>('English');
   const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const [workspaceAccessToken, setWorkspaceTokenState] = useState<string | null>(null);
 
   // Daily Active Study Timer (with Pause & Resume)
   const [timerRunning, setTimerRunning] = useState<boolean>(true);
@@ -257,6 +263,8 @@ export function FinverseProvider({ children }: { children: React.ReactNode }) {
     const unsub = onAuthStateChanged(auth, async (firebaseUser) => {
       setUser(firebaseUser);
       if (!firebaseUser) {
+        clearWorkspaceAccessToken();
+        setWorkspaceTokenState(null);
         setProfile(null);
         setIsAdmin(false);
         setProgressMap({});
@@ -450,27 +458,46 @@ export function FinverseProvider({ children }: { children: React.ReactNode }) {
     };
   }, [authReady, user, isAdmin]);
 
-  const signInWithGoogle = useCallback(async () => {
+  const connectGoogleWorkspace = useCallback(async (): Promise<string | null> => {
     try {
-      await signInWithPopup(auth, googleProvider);
-      showToast('Signed in to FINVERSE');
+      const result = await signInWithPopup(auth, googleProvider);
+      const credential = GoogleAuthProvider.credentialFromResult(result);
+      const token = credential?.accessToken || null;
+      setWorkspaceAccessToken(token);
+      setWorkspaceTokenState(token);
+      if (token) {
+        showToast('Connected to Google Workspace');
+      } else {
+        showToast('Signed in to FINVERSE');
+      }
+      return token;
     } catch (error) {
-      const code = typeof error === 'object' && error !== null && 'code' in error ? String((error as { code?: unknown }).code) : '';
+      const code =
+        typeof error === 'object' && error !== null && 'code' in error
+          ? String((error as { code?: unknown }).code)
+          : '';
       if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
         showToast('Sign-in cancelled. Click Sign in with Google whenever you are ready.');
-        return;
+        return null;
       }
       if (code === 'auth/popup-blocked') {
         console.warn('Google sign-in popup blocked by browser:', code);
         showToast('Popup was blocked by your browser. Allow popups for this site and try again.');
-        return;
+        return null;
       }
       console.warn('Google sign-in failed:', code || error);
       showToast('Unable to complete Google sign-in right now. Please try again.');
+      return null;
     }
   }, [showToast]);
 
+  const signInWithGoogle = useCallback(async () => {
+    await connectGoogleWorkspace();
+  }, [connectGoogleWorkspace]);
+
   const signOutUser = useCallback(async () => {
+    clearWorkspaceAccessToken();
+    setWorkspaceTokenState(null);
     await signOut(auth);
     setGuestMode(false);
     showToast('Signed out');
@@ -753,6 +780,8 @@ export function FinverseProvider({ children }: { children: React.ReactNode }) {
         toggleTheme,
         language,
         setLanguage,
+        workspaceAccessToken,
+        connectGoogleWorkspace,
         signInWithGoogle,
         signOutUser,
         saveOnboarding,

@@ -46,6 +46,7 @@ import {
   ExternalLink,
   FlaskConical,
   ShieldCheck,
+  Cloud,
 } from 'lucide-react';
 import { useFinverse } from './FinverseProvider';
 import { LanguageOption, NavSectionId } from '@/lib/types';
@@ -73,6 +74,7 @@ import NismHubAndLearnView from './NismHubAndLearnView';
 import NismPracticeAndQuizView from './NismPracticeAndQuizView';
 import NismCbtExamView from './NismCbtExamView';
 import NismAnalystLabView from './NismAnalystLabView';
+import WorkspaceHubView from './WorkspaceHubView';
 
 interface NavItem {
   id: NavSectionId;
@@ -146,6 +148,7 @@ const NAV_CATEGORIES: NavCategory[] = [
     id: 'growth',
     label: 'Library & Account',
     items: [
+      { id: 'workspace-hub', label: 'Google Workspace', icon: Cloud },
       { id: 'community', label: 'Forum, Books & Audio', icon: Users },
       { id: 'career-centre', label: 'Career Centre', icon: Briefcase },
       { id: 'certificates', label: 'Certificates', icon: Award },
@@ -816,6 +819,8 @@ export default function AppShell() {
             {activeSection === 'nism-15-exam' && <NismCbtExamView />}
 
             {activeSection === 'nism-15-lab' && <NismAnalystLabView />}
+
+            {activeSection === 'workspace-hub' && <WorkspaceHubView />}
 
             {activeSection === 'admin-panel' && <AdminPanelView />}
           </motion.div>
