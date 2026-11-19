@@ -24,20 +24,20 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'FUCK – Financial Understanding through Concepts & Know-how',
+  title: 'FINVERSE – The World of Practical Finance',
   description:
-    "Don't Just Learn Finance. Experience It. FUCK (Financial Understanding through Concepts & Know-how): practical finance education, financial modelling, accounting lab, stock market simulator, business simulation game, quant, and AI finance tutor.",
+    "Don't Just Learn Finance. Experience It. FINVERSE: practical finance education, NISM Series XV Research Analyst prep, financial modelling, accounting lab, stock market simulator, business simulation game, quant, and AI finance tutor.",
   openGraph: {
-    title: 'FUCK – Financial Understanding through Concepts & Know-how',
+    title: 'FINVERSE – The World of Practical Finance',
     description:
-      "Don't Just Learn Finance. Experience It. Financial Understanding through Concepts & Know-how from beginner to CFO level.",
+      "Don't Just Learn Finance. Experience It. Structured finance education from beginner to CFO and NISM certification level.",
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'FUCK – Financial Understanding through Concepts & Know-how',
+    title: 'FINVERSE – The World of Practical Finance',
     description:
-      "Don't Just Learn Finance. Experience It. Interactive curriculum, labs, and simulations.",
+      "Don't Just Learn Finance. Experience It. Interactive curriculum, NISM Series XV CBT simulator, labs, and simulations.",
   },
 };
 

@@ -47,10 +47,10 @@ export default function LandingPage() {
             className="flex flex-col leading-tight whitespace-nowrap shrink-0"
           >
             <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
-              FUCK
+              FINVERSE
             </span>
             <span className="hidden sm:block text-[10px] font-medium text-slate-500 dark:text-slate-400">
-              Financial Understanding through Concepts &amp; Know-how
+              The World of Practical Finance
             </span>
           </a>
 
@@ -116,7 +116,7 @@ export default function LandingPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
             <div className="lg:col-span-7 flex flex-col justify-center">
               <p className="text-sm font-medium text-blue-700 dark:text-blue-400 mb-3">
-                FUCK — Financial Understanding through Concepts &amp; Know-how
+                FINVERSE — The World of Practical Finance
               </p>
               <h1
                 className="text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.12] max-w-2xl"
@@ -388,7 +388,7 @@ export default function LandingPage() {
 
       <footer className="border-t border-slate-200 dark:border-slate-800 py-8 px-6">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
-          <p>FUCK — Financial Understanding through Concepts &amp; Know-how. Educational use only; not investment, tax, or official exam-body advice.</p>
+          <p>FINVERSE — The World of Practical Finance. Educational use only; not investment, tax, or official exam-body advice.</p>
           <div className="flex items-center gap-4 shrink-0">
             <a
               href="https://www.logivon.in"

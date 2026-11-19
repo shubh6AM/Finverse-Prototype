@@ -438,10 +438,10 @@ export const CURATED_FINANCE_LIBRARY: LibraryBookItem[] = [
   {
     id: 'lib-book-1',
     authorId: 'finverse-editorial',
-    authorName: 'FUCK Editorial Desk',
+    authorName: 'FINVERSE Editorial Desk',
     itemType: 'book',
     title: 'The Balance Sheet Detective: Reading Annual Reports Like an Analyst',
-    bookAuthor: 'R. Subramanian (FUCK Monograph)',
+    bookAuthor: 'R. Subramanian (FINVERSE Monograph)',
     category: 'Financial Accounting & Analysis',
     durationMinutes: 45,
     summary:
@@ -453,7 +453,7 @@ export const CURATED_FINANCE_LIBRARY: LibraryBookItem[] = [
   {
     id: 'lib-book-2',
     authorId: 'finverse-editorial',
-    authorName: 'FUCK Editorial Desk',
+    authorName: 'FINVERSE Editorial Desk',
     itemType: 'book',
     title: 'Valuation Blueprint: DCF, Trading Comps & M&A Deal Math',
     bookAuthor: 'Ananya Deshmukh, CFA',
@@ -468,10 +468,10 @@ export const CURATED_FINANCE_LIBRARY: LibraryBookItem[] = [
   {
     id: 'lib-audio-1',
     authorId: 'finverse-audio',
-    authorName: 'FUCK Audio Studio',
+    authorName: 'FINVERSE Audio Studio',
     itemType: 'audiobook',
     title: '60-Minute Master Audiobook: From Double-Entry Bookkeeping to CFO Capital Allocation',
-    bookAuthor: 'Narrated by FUCK Faculty',
+    bookAuthor: 'Narrated by FINVERSE Faculty',
     category: 'Corporate Finance & Accounting',
     durationMinutes: 60,
     summary:
@@ -481,7 +481,7 @@ export const CURATED_FINANCE_LIBRARY: LibraryBookItem[] = [
         title: 'Chapter 1: Why Assets Always Equal Liabilities Plus Equity (00:00 – 12:00)',
         timestampMin: 0,
         narrationText:
-          'Welcome to Chapter 1 of the FUCK 60-Minute Finance Master Audiobook. Every enterprise, from a corner pharmacy to a multinational conglomerate, operates inside one unbreakable mirror: Assets equal Liabilities plus Owner Equity. Whenever cash leaves the bank to purchase equipment, one asset transforms into another. Whenever inventory arrives on thirty-day supplier credit, Assets and Liabilities expand in lockstep. Remember that Profit is not Cash: Revenue belongs to the period goods are delivered, regardless of when the customer wire lands in the bank.',
+          'Welcome to Chapter 1 of the FINVERSE 60-Minute Finance Master Audiobook. Every enterprise, from a corner pharmacy to a multinational conglomerate, operates inside one unbreakable mirror: Assets equal Liabilities plus Owner Equity. Whenever cash leaves the bank to purchase equipment, one asset transforms into another. Whenever inventory arrives on thirty-day supplier credit, Assets and Liabilities expand in lockstep. Remember that Profit is not Cash: Revenue belongs to the period goods are delivered, regardless of when the customer wire lands in the bank.',
       },
       {
         title: 'Chapter 2: Reading Cash Flows & Spotting Working Capital Traps (12:00 – 24:00)',
@@ -514,10 +514,10 @@ export const CURATED_FINANCE_LIBRARY: LibraryBookItem[] = [
   {
     id: 'lib-audio-2',
     authorId: 'finverse-audio',
-    authorName: 'FUCK Audio Studio',
+    authorName: 'FINVERSE Audio Studio',
     itemType: 'audiobook',
     title: '60-Minute Audio Guide: Indian Stock Markets, Macro Cycles & Wealth Compounding',
-    bookAuthor: 'Narrated by FUCK Macro Desk',
+    bookAuthor: 'Narrated by FINVERSE Macro Desk',
     category: 'Investing & Personal Wealth',
     durationMinutes: 60,
     summary:
@@ -587,7 +587,7 @@ export const FALLBACK_FINANCE_NEWS: FinanceNewsArticle[] = [
   {
     id: 'news-4',
     title: 'Household Wealth Shift: Term Protection, Emergency Buffers & Tax-Regime Planning',
-    source: 'FUCK Personal Finance Digest',
+    source: 'FINVERSE Personal Finance Digest',
     category: 'Personal Finance & Tax',
     publishedLabel: 'Wealth Desk',
     summary:

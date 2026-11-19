@@ -87,7 +87,7 @@ export const SIMULATED_MARKET_ASSETS: SimulatedAsset[] = [
   },
   {
     symbol: 'IND50ETF',
-    name: 'FUCK Broad Large-Cap 50 ETF',
+    name: 'FINVERSE Broad Large-Cap 50 ETF',
     assetClass: 'ETF',
     sector: 'Index Basket',
     marketCapClass: 'Large Cap',
@@ -104,7 +104,7 @@ export const SIMULATED_MARKET_ASSETS: SimulatedAsset[] = [
   },
   {
     symbol: 'FLEXICAPMF',
-    name: 'FUCK Flexi-Cap Growth Fund',
+    name: 'FINVERSE Flexi-Cap Growth Fund',
     assetClass: 'Mutual Fund',
     sector: 'Diversified Equity',
     marketCapClass: 'Mid Cap',

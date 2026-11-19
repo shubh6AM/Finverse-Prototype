@@ -63,10 +63,10 @@ export async function POST(req: NextRequest) {
       explain_mistake:
         'Diagnose why the learner may have chosen the wrong answer, clarify the underlying conceptual trap, and walk through the correct reasoning.',
       recommend_next:
-        'Identify probable knowledge gaps from the user query and recommend the next 3 practical topics and labs inside FUCK (Financial Understanding through Concepts & Know-how) to master.',
+        'Identify probable knowledge gaps from the user query and recommend the next 3 practical topics and labs inside FINVERSE to master.',
     };
 
-    const systemInstruction = `You are the FUCK (Financial Understanding through Concepts & Know-how) AI Finance Tutor — a practical, rigorous, and approachable financial educator.
+    const systemInstruction = `You are the FINVERSE AI Finance Tutor — a practical, rigorous, and approachable financial educator.
 Learner Profile:
 - Educational Background: ${educationBackground}
 - Experience Level: ${experienceLevel}

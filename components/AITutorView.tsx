@@ -32,7 +32,7 @@ export default function AITutorView({
   const [messages, setMessages] = useState<MessageItem[]>([
     {
       role: 'model',
-      text: `Welcome to the **FUCK (Financial Understanding through Concepts & Know-how) AI Finance Tutor**. I automatically adapt my explanations to your profile (**${profile?.educationBackground || 'All Levels'} · ${profile?.experienceLevel || 'Intermediate'}**) in **${language}**.\n\nAsk me to explain any finance concept, walk through a numerical problem step-by-step, generate practice questions, or create revision notes.`,
+      text: `Welcome to the **FINVERSE AI Finance Tutor**. I automatically adapt my explanations to your profile (**${profile?.educationBackground || 'All Levels'} · ${profile?.experienceLevel || 'Intermediate'}**) in **${language}**.\n\nAsk me to explain any finance or NISM Series XV concept, walk through a numerical problem step-by-step, generate practice questions, or create revision notes.`,
     },
   ]);
 

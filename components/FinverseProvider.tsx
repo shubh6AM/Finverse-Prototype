@@ -286,7 +286,7 @@ export function FinverseProvider({ children }: { children: React.ReactNode }) {
       try {
         const snap = await getDoc(profileRef);
         if (!snap.exists()) {
-          const displayName = (firebaseUser.displayName || 'FUCK Learner').slice(0, 100);
+          const displayName = (firebaseUser.displayName || 'FINVERSE Learner').slice(0, 100);
           const initialProfile = {
             userId: firebaseUser.uid,
             displayName,
@@ -453,7 +453,7 @@ export function FinverseProvider({ children }: { children: React.ReactNode }) {
   const signInWithGoogle = useCallback(async () => {
     try {
       await signInWithPopup(auth, googleProvider);
-      showToast('Signed in to FUCK');
+      showToast('Signed in to FINVERSE');
     } catch (error) {
       const code = typeof error === 'object' && error !== null && 'code' in error ? String((error as { code?: unknown }).code) : '';
       if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
@@ -634,7 +634,7 @@ export function FinverseProvider({ children }: { children: React.ReactNode }) {
       const alreadyIssued = certificates.some((c) => c.courseId === courseId);
       if (alreadyIssued) return;
       const certId = `cert_${courseId}_${user.uid.slice(0, 8)}`;
-      const code = `FUCK-${new Date().getFullYear()}-${user.uid.slice(0, 4).toUpperCase()}-${courseId.slice(0, 4).toUpperCase()}`;
+      const code = `FINV-${new Date().getFullYear()}-${user.uid.slice(0, 4).toUpperCase()}-${courseId.slice(0, 4).toUpperCase()}`;
       try {
         await setDoc(doc(db, 'users', user.uid, 'certificates', certId), {
           userId: user.uid,

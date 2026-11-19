@@ -212,7 +212,7 @@ export default function FinancialCalculatorWidget({
       <div className="px-4 py-2.5 bg-slate-900 dark:bg-slate-950 text-white flex items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-xs font-semibold">
           <Calculator className="w-3.5 h-3.5 text-blue-400" />
-          <span>FUCK BA-II Exam Calculator</span>
+          <span>FINVERSE BA-II Exam Calculator</span>
         </div>
         {onClose && (
           <button

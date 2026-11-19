@@ -198,6 +198,51 @@ export default function DashboardView({ onNavigate }: DashboardViewProps) {
         </div>
       </div>
 
+      {/* Featured NISM Series-XV Research Analyst Certification Banner */}
+      <div className="glass-surface rounded-2xl p-5 border border-blue-200/80 dark:border-blue-900/60 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div className="space-y-1">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400">
+            NEW · NISM CERTIFICATION ACADEMY (OFFICIAL NOV-2025 WORKBOOK)
+          </p>
+          <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+            NISM-Series-XV: Research Analyst Certification Examination Suite
+          </h2>
+          <p className="text-xs text-slate-600 dark:text-slate-300">
+            15 Official Chapters + 40 Formulas · 730+ Beginner-to-Advanced Questions · 25 Case Studies · 5 Real 100-Mark CBT Mocks (with Excel/Calc) · Practical Analyst Lab
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => onNavigate('nism-15-hub')}
+            className="px-3.5 py-2 text-xs font-semibold rounded-xl bg-blue-700 hover:bg-blue-800 text-white cursor-pointer"
+          >
+            Open NISM XV Hub
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('nism-15-practice')}
+            className="px-3 py-2 text-xs font-semibold rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+          >
+            730+ Q-Bank
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('nism-15-exam')}
+            className="px-3 py-2 text-xs font-semibold rounded-xl border border-emerald-300 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 cursor-pointer"
+          >
+            Real CBT Mock
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('nism-15-lab')}
+            className="px-3 py-2 text-xs font-semibold rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+          >
+            Analyst Lab
+          </button>
+        </div>
+      </div>
+
       {/* Announcements Banner */}
       {announcements.length > 0 && (
         <div className="glass-surface rounded-2xl p-4 border-blue-200/80 dark:border-blue-800/70">

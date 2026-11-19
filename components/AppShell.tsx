@@ -44,6 +44,8 @@ import {
   Play,
   Pause,
   ExternalLink,
+  FlaskConical,
+  ShieldCheck,
 } from 'lucide-react';
 import { useFinverse } from './FinverseProvider';
 import { LanguageOption, NavSectionId } from '@/lib/types';
@@ -51,6 +53,7 @@ import { CURRICULUM_COURSES, LESSONS } from '@/lib/curriculum-data';
 import { QUIZZES } from '@/lib/quiz-data';
 import { COMPANY_ANALYSIS_DATASET } from '@/lib/simulations-data';
 import { FINANCE_HISTORY_FACTS, QUANT_PRACTICE_PAPERS } from '@/lib/quant-tech-library-data';
+import { NISM15_CHAPTERS } from '@/lib/nism15-curriculum-data';
 
 import DashboardView from './DashboardView';
 import CurriculumAndLessonView from './CurriculumAndLessonView';
@@ -66,6 +69,10 @@ import EcosystemViews from './EcosystemViews';
 import AdminPanelView from './AdminPanelView';
 import QuantAndTechView from './QuantAndTechView';
 import NewsAndFactsView from './NewsAndFactsView';
+import NismHubAndLearnView from './NismHubAndLearnView';
+import NismPracticeAndQuizView from './NismPracticeAndQuizView';
+import NismCbtExamView from './NismCbtExamView';
+import NismAnalystLabView from './NismAnalystLabView';
 
 interface NavItem {
   id: NavSectionId;
@@ -94,6 +101,17 @@ const NAV_CATEGORIES: NavCategory[] = [
       { id: 'explore-courses', label: 'Explore Courses', icon: BookOpen },
       { id: 'learning-paths', label: 'Learning Paths', icon: Compass },
       { id: 'my-learning', label: 'My Learning', icon: GraduationCap },
+    ],
+  },
+  {
+    id: 'nism',
+    label: 'NISM Certifications',
+    items: [
+      { id: 'nism-15-hub', label: 'NISM XV Hub & Vault', icon: Award },
+      { id: 'nism-15-learn', label: 'NISM XV Topic Learning', icon: BookOpen },
+      { id: 'nism-15-practice', label: 'NISM XV 730+ Q-Bank', icon: ClipboardCheck },
+      { id: 'nism-15-exam', label: 'NISM XV CBT Mock Exams', icon: ShieldCheck },
+      { id: 'nism-15-lab', label: 'NISM XV Analyst Lab', icon: FlaskConical },
     ],
   },
   {
@@ -177,6 +195,7 @@ export default function AppShell() {
   const [activeSection, setActiveSection] = useState<NavSectionId>('dashboard');
   const [selectedLessonId, setSelectedLessonId] = useState<string | null>(null);
   const [selectedQuizId, setSelectedQuizId] = useState<string | null>(null);
+  const [nismChapterTarget, setNismChapterTarget] = useState<number | null>(null);
   const [tutorPrefillPrompt, setTutorPrefillPrompt] = useState<string | null>(null);
   const [tutorPrefillTopic, setTutorPrefillTopic] = useState<string | null>(null);
 
@@ -185,6 +204,7 @@ export default function AppShell() {
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>({
     overview: true,
     curriculum: true,
+    nism: true,
     labs: true,
     assessments: true,
     growth: true,
@@ -265,6 +285,13 @@ export default function AppShell() {
         section: 'finance-facts',
       });
     });
+    NISM15_CHAPTERS.forEach((ch) => {
+      items.push({
+        label: `NISM XV Ch ${ch.chapterNumber}: ${ch.shortTitle}`,
+        subtitle: `NISM Series-XV · ${ch.weightageMarks} Marks Weightage`,
+        section: 'nism-15-learn',
+      });
+    });
     return items;
   }, [categories]);
 
@@ -323,10 +350,10 @@ export default function AppShell() {
             className="text-left cursor-pointer min-w-0 pr-2"
           >
             <span className="text-base font-bold tracking-tight text-slate-900 dark:text-white block">
-              FUCK
+              FINVERSE
             </span>
             <span className="text-[10px] text-slate-500 dark:text-slate-400 block leading-tight mt-0.5 truncate">
-              Financial Understanding through Concepts &amp; Know-how
+              The World of Practical Finance
             </span>
           </button>
         ) : (
@@ -334,9 +361,9 @@ export default function AppShell() {
             type="button"
             onClick={() => navigateTo('dashboard')}
             className="mx-auto text-xs font-bold text-blue-700 dark:text-blue-400 cursor-pointer"
-            title="FUCK — Financial Understanding through Concepts & Know-how"
+            title="FINVERSE — The World of Practical Finance"
           >
-            FUCK
+            FV
           </button>
         )}
 
@@ -424,7 +451,7 @@ export default function AppShell() {
             <div className="flex items-center justify-between gap-2">
               <div className="min-w-0">
                 <p className="text-xs font-semibold text-slate-900 dark:text-white truncate">
-                  {profile?.displayName || user.displayName || 'FUCK Learner'}
+                  {profile?.displayName || user.displayName || 'FINVERSE Learner'}
                 </p>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
                   {profile?.levelTitle || 'Finance Explorer'} · <span className="font-mono-num">{profile?.xp || 0} XP</span>
@@ -529,7 +556,7 @@ export default function AppShell() {
                 onFocus={() => setSearchFocused(true)}
                 onBlur={() => setTimeout(() => setSearchFocused(false), 180)}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search courses, quant, Excel/SQL/Python, quizzes, facts..."
+                placeholder="Search NISM XV, courses, quant, Excel/SQL/Python, quizzes..."
                 className="w-full pl-9 pr-3 py-1.5 text-sm bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg focus:outline-none focus:border-blue-600"
               />
               {searchFocused && searchResults.length > 0 && (
@@ -764,6 +791,32 @@ export default function AppShell() {
               <EcosystemViews section={activeSection} onNavigate={navigateTo} />
             )}
 
+            {(activeSection === 'nism-15-hub' || activeSection === 'nism-15-learn') && (
+              <NismHubAndLearnView
+                key={`nism-hub-${activeSection}-${nismChapterTarget || 0}`}
+                mode={activeSection}
+                initialChapter={nismChapterTarget}
+                onNavigate={navigateTo}
+                onOpenChapterPractice={(chNum) => {
+                  setNismChapterTarget(chNum);
+                  navigateTo('nism-15-practice');
+                }}
+                onAskTutor={askTutor}
+              />
+            )}
+
+            {activeSection === 'nism-15-practice' && (
+              <NismPracticeAndQuizView
+                key={`nism-practice-${nismChapterTarget || 0}`}
+                initialChapter={nismChapterTarget}
+                onAskTutor={askTutor}
+              />
+            )}
+
+            {activeSection === 'nism-15-exam' && <NismCbtExamView />}
+
+            {activeSection === 'nism-15-lab' && <NismAnalystLabView />}
+
             {activeSection === 'admin-panel' && <AdminPanelView />}
           </motion.div>
         </main>
@@ -774,7 +827,7 @@ export default function AppShell() {
         <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
           <div className="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl max-w-lg w-full p-6 space-y-4">
             <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
-              <h2 className="text-base font-bold">FUCK Help &amp; Learning Guide</h2>
+              <h2 className="text-base font-bold">FINVERSE Help &amp; Learning Guide</h2>
               <button
                 type="button"
                 onClick={() => setHelpOpen(false)}
@@ -785,13 +838,16 @@ export default function AppShell() {
             </div>
             <div className="space-y-2.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
               <p className="font-semibold text-slate-900 dark:text-white">
-                FUCK — Financial Understanding through Concepts &amp; Know-how · Don&apos;t Just Learn Finance. Experience It.
+                FINVERSE — The World of Practical Finance · Don&apos;t Just Learn Finance. Experience It.
               </p>
               <p>
-                <strong>20-Part Lessons &amp; 10 Practice Sets/Chapter:</strong> Master all 32 chapters across 6 finance tracks in English, Hinglish, or Hindi with 200 multi-format practice questions per chapter.
+                <strong>NISM Series-XV Certification Academy:</strong> Master all 15 official Nov-2025 workbook chapters, 40 formulas, 730+ verified questions, 25 case studies, 5 real 100-mark CBT mock exams (with built-in Excel/Calc), and the interactive Research Analyst Lab.
               </p>
               <p>
-                <strong>9-Tier Quizzes &amp; 30 Proctored Final Exams:</strong> Every quiz includes a built-in BA-II Plus Financial Calculator and reshuffles questions &amp; choices on retake. Final Subject Exams enforce fullscreen anti-cheat proctoring.
+                <strong>20-Part Lessons &amp; 10 Practice Sets/Chapter:</strong> Master all 32 core chapters across 6 finance tracks in English, Hinglish, or Hindi with 200 multi-format practice questions per chapter.
+              </p>
+              <p>
+                <strong>9-Tier Quizzes &amp; Proctored Final Exams:</strong> Every quiz includes a built-in BA-II Plus Financial Calculator and reshuffles questions &amp; choices on retake.
               </p>
               <p>
                 <strong>Quant, Excel, SQL &amp; Python + 60-Min Audiobooks:</strong> Practice speed math, interactive SQL/Excel/Python queries, live grounded daily finance news, and upload or listen to 60-minute finance audiobooks.

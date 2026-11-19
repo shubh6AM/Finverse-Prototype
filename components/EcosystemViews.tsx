@@ -349,7 +349,7 @@ export default function EcosystemViews({ section, onNavigate }: EcosystemProps) 
         {showCompetency && (
           <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 space-y-2 text-xs">
             <p className="text-sm font-bold text-slate-900 dark:text-white">
-              FUCK Skill Competency Report — {profile?.displayName || 'Learner'}
+              FINVERSE Skill Competency Report — {profile?.displayName || 'Learner'}
             </p>
             <p>
               Target Role Readiness: <strong>{activeRole.role}</strong> · Lessons Completed: <strong className="font-mono-num">{completedLessons}</strong> · Average Exam Score: <strong className="font-mono-num">{avgScore}%</strong> · Verified XP: <strong className="font-mono-num">{profile?.xp || 0}</strong>
@@ -1088,7 +1088,7 @@ export default function EcosystemViews({ section, onNavigate }: EcosystemProps) 
           <div>
             <h1 className="text-2xl font-bold text-slate-900 dark:text-white">Verifiable Course Certificates</h1>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-              Earned automatically when you complete published course lessons. Note: FUCK certificates are platform completion credentials, not statutory degrees.
+              Earned automatically when you complete published course lessons. Note: FINVERSE certificates are platform completion credentials, not statutory degrees.
             </p>
           </div>
           {certificates.length > 0 && (
@@ -1107,7 +1107,7 @@ export default function EcosystemViews({ section, onNavigate }: EcosystemProps) 
             type="text"
             value={verifyInput}
             onChange={(e) => setVerifyInput(e.target.value)}
-            placeholder="Verify a Certificate ID (e.g. FUCK-2026-...)"
+            placeholder="Verify a Certificate ID (e.g. FINV-2026-...)"
             className="flex-1 min-w-[220px] px-3 py-2 text-xs font-mono-num border border-slate-200 dark:border-slate-700 rounded-lg bg-slate-50 dark:bg-slate-950"
           />
           {verifyInput.trim() && (
@@ -1121,14 +1121,14 @@ export default function EcosystemViews({ section, onNavigate }: EcosystemProps) 
           <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-10 text-center">
             <Award className="w-8 h-8 text-slate-400 mx-auto mb-3" />
             <p className="text-sm font-medium">No certificates earned yet</p>
-            <p className="text-xs text-slate-500 mt-1">Complete any course lesson in Explore Courses to unlock your first verified FUCK certificate.</p>
+            <p className="text-xs text-slate-500 mt-1">Complete any course lesson in Explore Courses to unlock your first verified FINVERSE certificate.</p>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {certificates.map((cert) => (
               <div key={cert.verificationCode} className="bg-white dark:bg-slate-950 border-2 border-slate-900 dark:border-slate-300 rounded-xl p-8 space-y-4">
                 <div className="flex justify-between items-start">
-                  <span className="text-sm font-bold tracking-wider">FUCK ACADEMY</span>
+                  <span className="text-sm font-bold tracking-wider">FINVERSE ACADEMY</span>
                   <Award className="w-6 h-6 text-blue-700 dark:text-blue-400" />
                 </div>
                 <p className="text-xs text-slate-500">Certificate of Practical Completion</p>
@@ -1138,7 +1138,7 @@ export default function EcosystemViews({ section, onNavigate }: EcosystemProps) 
                 </p>
                 <div className="pt-4 border-t border-slate-200 dark:border-slate-800 flex justify-between text-xs font-mono-num text-slate-500">
                   <span>ID: {cert.verificationCode}</span>
-                  <span>Financial Understanding through Concepts &amp; Know-how</span>
+                  <span>FINVERSE · The World of Practical Finance</span>
                 </div>
               </div>
             ))}

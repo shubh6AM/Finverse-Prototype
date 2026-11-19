@@ -39,7 +39,12 @@ export type NavSectionId =
   | 'community'
   | 'certificates'
   | 'settings'
-  | 'admin-panel';
+  | 'admin-panel'
+  | 'nism-15-hub'
+  | 'nism-15-learn'
+  | 'nism-15-practice'
+  | 'nism-15-exam'
+  | 'nism-15-lab';
 
 export interface UserProfile {
   userId: string;
@@ -262,3 +267,98 @@ export interface FinanceNewsArticle {
   keyTakeaway: string;
   url?: string;
 }
+
+export type NismDifficulty = 'Beginner' | 'Intermediate' | 'Advanced';
+
+export type NismQuestionType =
+  | 'Conceptual'
+  | 'Numerical'
+  | 'Regulatory'
+  | 'Scenario'
+  | 'Case-Based';
+
+export interface NismSubTopic {
+  code: string;
+  title: string;
+  summary: string;
+  keyPoints: string[];
+  examNote?: string;
+}
+
+export interface NismChapter {
+  chapterNumber: number;
+  title: string;
+  shortTitle: string;
+  weightageMarks: number;
+  difficultyTier: NismDifficulty;
+  estimatedMinutes: number;
+  overview: string;
+  learningObjectives: string[];
+  subTopics: NismSubTopic[];
+  comparisonTable?: {
+    caption: string;
+    headers: string[];
+    rows: string[][];
+  };
+  examTraps: string[];
+  keyFormulas: string[];
+  pdfNoteUrl?: string;
+}
+
+export interface NismFormulaItem {
+  id: string;
+  chapterNumber: number;
+  category:
+    | 'Valuation'
+    | 'Financial Ratios'
+    | 'Debt & Fixed Income'
+    | 'Risk & Return'
+    | 'Commodities & Corporate Actions'
+    | 'Liquidity & Technical';
+  name: string;
+  expression: string;
+  meaning: string;
+  workedExample: string;
+}
+
+export interface NismResourcePdf {
+  id: string;
+  title: string;
+  category: 'Official Workbook' | 'Formula & Exam Docs' | 'Revision Mocks' | 'Chapter Notes';
+  href: string;
+  description: string;
+}
+
+export interface NismQuestion {
+  id: string;
+  chapterNumber: number;
+  topic: string;
+  difficulty: NismDifficulty;
+  questionType: NismQuestionType;
+  prompt: string;
+  options: [string, string, string, string];
+  correctIndex: 0 | 1 | 2 | 3;
+  explanation: string;
+  caseId?: string;
+}
+
+export interface NismCaseStudy {
+  id: string;
+  title: string;
+  chapterNumber: number;
+  difficulty: NismDifficulty;
+  scenarioText: string;
+  dataTable?: {
+    headers: string[];
+    rows: (string | number)[][];
+  };
+  questions: [NismQuestion, NismQuestion, NismQuestion, NismQuestion];
+}
+
+export type NismExamQuestionStatus =
+  | 'not_visited'
+  | 'not_answered'
+  | 'answered'
+  | 'marked_review'
+  | 'answered_marked';
+

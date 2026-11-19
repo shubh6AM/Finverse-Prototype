@@ -93,7 +93,7 @@ export default function NewsAndFactsView({ mode, onAskTutor }: NewsAndFactsViewP
               Daily Finance News &amp; Market Intelligence
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-              Grounded briefings from top financial outlets (Reuters, Mint, ET, FT, RBI, SEBI) connected directly to what you learn in FUCK.
+              Grounded briefings from top financial outlets (Reuters, Mint, ET, FT, RBI, SEBI) connected directly to what you learn in FINVERSE.
             </p>
           </div>
           <div className="flex items-center gap-3">
@@ -158,7 +158,7 @@ export default function NewsAndFactsView({ mode, onAskTutor }: NewsAndFactsViewP
                   {art.summary}
                 </p>
                 <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs text-slate-700 dark:text-slate-300">
-                  <span className="font-semibold text-emerald-700 dark:text-emerald-400">FUCK Study Link: </span>
+                  <span className="font-semibold text-emerald-700 dark:text-emerald-400">FINVERSE Study Link: </span>
                   {art.keyTakeaway}
                 </div>
               </div>

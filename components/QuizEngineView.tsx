@@ -518,7 +518,7 @@ export default function QuizEngineView({
                 <li><strong>Lockdown Active:</strong> Switching tabs, minimizing, or losing window focus triggers a Strike.</li>
                 <li><strong>3-Strike Auto-Submit:</strong> At Strike 3/3, your exam automatically locks and submits.</li>
                 <li><strong>Anti-Cheating Controls:</strong> Right-click, Copy/Cut/Paste, and DevTools shortcuts are blocked.</li>
-                <li><strong>Permitted Tool:</strong> Built-in FUCK BA-II Financial Calculator is enabled inside the exam bar.</li>
+                <li><strong>Permitted Tool:</strong> Built-in FINVERSE BA-II Financial Calculator is enabled inside the exam bar.</li>
               </ul>
 
               <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">

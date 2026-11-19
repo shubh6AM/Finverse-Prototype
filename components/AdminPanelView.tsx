@@ -22,7 +22,7 @@ export default function AdminPanelView() {
   const [educationLevel, setEducationLevel] = useState('Professional Qualifications');
   const [qualification, setQualification] = useState('CFA Level I');
   const [difficulty, setDifficulty] = useState<DifficultyLevel>('Intermediate');
-  const [sourceVersion, setSourceVersion] = useState('FUCK Syllabus v3.0');
+  const [sourceVersion, setSourceVersion] = useState('FINVERSE Syllabus v3.0');
   const [status, setStatus] = useState<'draft' | 'review' | 'published' | 'archived'>('published');
   const [contentSummary, setContentSummary] = useState('');
 
@@ -42,7 +42,7 @@ export default function AdminPanelView() {
         <Shield className="w-8 h-8 text-red-700 mx-auto mb-2" />
         <h2 className="text-lg font-bold">Administrator Access Required</h2>
         <p className="text-xs text-slate-500 mt-1">
-          Only authorized FUCK administrators can modify curriculum states, announcements, and syllabus configurations.
+          Only authorized FINVERSE administrators can modify curriculum states, announcements, and syllabus configurations.
         </p>
       </div>
     );

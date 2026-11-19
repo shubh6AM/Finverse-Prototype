@@ -114,10 +114,10 @@ export default function OnboardingModal() {
               Personalize Your Learning Roadmap
             </p>
             <h2 className="text-2xl font-bold text-slate-900 dark:text-white mt-1">
-              Welcome to FUCK
+              Welcome to FINVERSE
             </h2>
             <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-              Financial Understanding through Concepts &amp; Know-how · Don&apos;t Just Learn Finance. Experience It.
+              The World of Practical Finance · Don&apos;t Just Learn Finance. Experience It.
             </p>
             <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
               Tell us your background and goals. You can update all preferences anytime in Settings.
