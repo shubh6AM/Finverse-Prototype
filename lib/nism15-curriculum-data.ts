@@ -20,25 +20,11 @@ export const NISM15_EXAM_BLUEPRINT = {
 
 export const NISM15_OFFICIAL_PDFS: NismResourcePdf[] = [
   {
-    id: 'pdf-workbook',
-    title: 'Official NISM-Series-XV Workbook (Nov 2025)',
-    category: 'Official Workbook',
-    href: '/assets/aistudio/NISM-Series-XV_Research_Analyst_Certification_Examination_November-2025_88d6dc18.pdf',
-    description: 'Complete 15-chapter official NISM workbook effective Jan 20, 2026 including Annexures 1–3 and blueprint.',
-  },
-  {
     id: 'pdf-formula-full',
     title: 'NISM XV Full 40-Formula Master Sheet',
     category: 'Formula & Exam Docs',
     href: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
     description: 'All 40 core formulas across Valuation, Ratios, Bonds, Risk-Return, Commodities & Technicals.',
-  },
-  {
-    id: 'pdf-formula-compact',
-    title: 'NISM Series-15 Quick Formula Compendium',
-    category: 'Formula & Exam Docs',
-    href: '/assets/aistudio/___________-____________c9664f42.pdf',
-    description: 'Compact last-day revision formula digest.',
   },
   {
     id: 'pdf-admit-card',
@@ -95,97 +81,6 @@ export const NISM15_OFFICIAL_PDFS: NismResourcePdf[] = [
     category: 'Revision Mocks',
     href: '/assets/aistudio/NISM_XV_Revision_Shee_Mock_test_6_885b14d6.pdf',
     description: 'High-yield revision questions and answers set 6.',
-  },
-  {
-    id: 'pdf-ch1',
-    title: 'Chapter 1 Detailed Notes – Research Analyst Profession',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_1_-_INTRODUCTION_TO_RESEARCH_ANALYST_PROFESSION_00a2a1c7.pdf',
-    description: 'Structured chapter notes covering sell-side, buy-side, independent RAs and analyst qualities.',
-  },
-  {
-    id: 'pdf-ch2',
-    title: 'Chapter 2 Detailed Notes – Securities Market',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_2_INTRODUCTION_TO__SECURITIES_MARKET_f47a9c8c.pdf',
-    description: 'Primary/secondary markets, products, intermediaries, and SCRA 1956.',
-  },
-  {
-    id: 'pdf-ch3',
-    title: 'Chapter 3 Detailed Notes – Equity & Debt Terminology',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_3_TERMINOLOGY_IN_EQUITY_AND_DEBT_MARKETS_59157d67.pdf',
-    description: 'Enterprise value, EPS, bond yields, duration, AT1 bonds, contango & backwardation.',
-  },
-  {
-    id: 'pdf-ch4',
-    title: 'Chapter 4 Detailed Notes – Fundamentals of Research',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_4_FUNDAMENTALS_OF_RESEARCH_1fb6a6ed.pdf',
-    description: 'Fundamental vs technical vs quant vs behavioral research, mosaic analysis, gold & crude oil.',
-  },
-  {
-    id: 'pdf-ch5',
-    title: 'Chapter 5 Detailed Notes – Economic Analysis',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_5_ECONOMIC_ANALYSIS_6529718b.pdf',
-    description: 'GDP/GNP, inflation, RBI monetary & fiscal policy, BOP BPM6, secular & cyclical trends.',
-  },
-  {
-    id: 'pdf-ch6',
-    title: 'Chapter 6 Detailed Notes – Industry Analysis',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_6_INDUSTRY_ANALYSIS_32254b9a.pdf',
-    description: 'GICS/NIC, Porter 5 Forces, PESTLE, BCG Matrix, SCP, industry KPIs & taxation.',
-  },
-  {
-    id: 'pdf-ch7',
-    title: 'Chapter 7 Detailed Notes – Company Business & Governance',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_7_COMPANY_ANALYSIS_946f3b09.pdf',
-    description: 'Business model, SWOT, SEBI Clause 49 governance, share pledging & ESG/BRSR.',
-  },
-  {
-    id: 'pdf-ch8',
-    title: 'Chapter 8 Detailed Notes – Financial Statement Analysis',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_8_COMPANY_ANALYSIS___FINANCIAL_ANALYSIS_51f1bbdc.pdf',
-    description: 'Schedule III, Ind AS, Ratios, DuPont ROE, Cash Flow analysis & forecasting.',
-  },
-  {
-    id: 'pdf-ch9',
-    title: 'Chapter 9 Detailed Notes – Corporate Actions',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_9_CORPORATE_ACTIONS_121d1d29.pdf',
-    description: 'Dividends, rights, bonus, split, consolidation, M&A, demerger, buyback & delisting.',
-  },
-  {
-    id: 'pdf-ch10',
-    title: 'Chapter 10 Detailed Notes – Valuation Principles',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/CHAPTER_10_Valuation_Principles_fb500a63.pdf',
-    description: 'DCF (DDM, FCFF, FCFE, WACC, CAPM), relative multiples, SOTP & valuation pitfalls.',
-  },
-  {
-    id: 'pdf-ch11',
-    title: 'Chapter 11 Detailed Notes – Commodities Fundamental Analysis',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/Chapter_11_-_Fundamental_Analysis_of_Commodities_by_The_Valuation_School_d05bcc73.pdf',
-    description: 'Global exchanges, DXY inverse link, weather/geopolitics & hedge ratio calculations.',
-  },
-  {
-    id: 'pdf-ch12',
-    title: 'Chapter 12 Detailed Notes – Fundamentals of Risk & Return',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/Chapter_12_-_Fundamentals_of_Risk_and_Return_by_The_Valuation_School_775017c1.pdf',
-    description: 'HPR, CAGR, XIRR, systematic vs unsystematic risk, Sharpe/Treynor/Alpha & biases.',
-  },
-  {
-    id: 'pdf-ch13',
-    title: 'Chapter 13 Detailed Notes – Qualities of a Good Research Report',
-    category: 'Chapter Notes',
-    href: '/assets/aistudio/Chapter_13_-_Qualities_of_a_Good_Research_Report_by_The_Valuation_School_2bbda7a6.pdf',
-    description: 'Fact vs view sections, SEBI exclusions, rating conventions & 30-point checklist.',
   },
 ];
 
@@ -254,7 +149,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Management meetings should NEVER be used to ask basic facts already disclosed in the annual report.',
     ],
     keyFormulas: ['None (pure conceptual chapter — 1 mark weightage)'],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_1_-_INTRODUCTION_TO_RESEARCH_ANALYST_PROFESSION_00a2a1c7.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 2,
@@ -320,7 +215,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Sub-brokers no longer exist in India (discontinued April 1, 2019); Authorized Persons (APs) replaced them.',
     ],
     keyFormulas: ['REIT minimum real-estate investment: 80% | Distribution: 90%', 'InvIT minimum infra investment: 90% | Distribution: 90%'],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_2_INTRODUCTION_TO__SECURITIES_MARKET_f47a9c8c.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 3,
@@ -401,7 +296,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Modified Duration = Macaulay Duration / (1 + YTM)',
       'Basis = Spot Price − Futures Price',
     ],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_3_TERMINOLOGY_IN_EQUITY_AND_DEBT_MARKETS_59157d67.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 4,
@@ -465,7 +360,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Negative crude oil pricing happened on April 20, 2020 in WTI (Cushing delivery bottleneck), NOT Brent.',
     ],
     keyFormulas: ['Top-Down EIC: Economy → Industry → Company', 'Bottom-Up: Company → Industry → Economy'],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_4_FUNDAMENTALS_OF_RESEARCH_1fb6a6ed.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 5,
@@ -542,7 +437,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'GNP = GDP + Net Factor Income from Abroad (NFIA)',
       'Fiscal Deficit = Total Expenditure − (Revenue Receipts + Non-Debt Capital Receipts)',
     ],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_5_ECONOMIC_ANALYSIS_6529718b.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 6,
@@ -620,7 +515,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Total Market Size (Top-Down) = Organized Revenue / Organized Share %',
       'Effective Tax Rate = Base Rate × (1 + Surcharge%) × (1 + 4% Cess)',
     ],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_6_INDUSTRY_ANALYSIS_32254b9a.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 7,
@@ -686,7 +581,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Independent Directors (Executive Chair) >= 50% | (Non-Exec Chair) >= 33.3%',
       'Audit Committee Independent Directors >= 66.7% (2/3rd)',
     ],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_7_COMPANY_ANALYSIS_946f3b09.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 8,
@@ -769,7 +664,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Core Working Capital = Inventory + Receivables − Payables',
       'ICR = EBIT / Interest Expense',
     ],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_8_COMPANY_ANALYSIS___FINANCIAL_ANALYSIS_51f1bbdc.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 9,
@@ -833,7 +728,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Post-Bonus Price = Cum-Bonus Price / (1 + Bonus Ratio)',
       'Post-Split Price = Pre-Split Price / Split Factor',
     ],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_9_CORPORATE_ACTIONS_121d1d29.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 10,
@@ -918,7 +813,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'PEG = (P/E) / Growth%',
       'FCFF = EBIT(1−T) + D&A − CapEx − ΔNWC',
     ],
-    pdfNoteUrl: '/assets/aistudio/CHAPTER_10_Valuation_Principles_fb500a63.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 11,
@@ -971,7 +866,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Optimal Hedge Ratio (h*) = ρ × (σ_spot / σ_futures)',
       'Contracts Needed = (h* × Physical Exposure) / Futures Lot Size',
     ],
-    pdfNoteUrl: '/assets/aistudio/Chapter_11_-_Fundamental_Analysis_of_Commodities_by_The_Valuation_School_d05bcc73.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 12,
@@ -1041,7 +936,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
       'Jensen’s Alpha = Rp − [Rf + Beta × (Rm − Rf)]',
       'Stock Turnover = Shares Traded / Free Float Shares',
     ],
-    pdfNoteUrl: '/assets/aistudio/Chapter_12_-_Fundamentals_of_Risk_and_Return_by_The_Valuation_School_775017c1.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 13,
@@ -1101,7 +996,7 @@ export const NISM15_CHAPTERS: NismChapter[] = [
     keyFormulas: [
       'Workbook Quality Checklist: NPM > 10% | D/E < 1 | ICR > 3 | ROE > 15% | ROCE > 15%',
     ],
-    pdfNoteUrl: '/assets/aistudio/Chapter_13_-_Qualities_of_a_Good_Research_Report_by_The_Valuation_School_2bbda7a6.pdf',
+    pdfNoteUrl: '/assets/aistudio/NISM_XV_Formula_Sheet_Full_9b2d1139.pdf',
   },
   {
     chapterNumber: 14,

@@ -137,10 +137,8 @@ export default function NismHubAndLearnView({
 
   const pdfCategories: ('All' | NismResourcePdf['category'])[] = [
     'All',
-    'Official Workbook',
     'Formula & Exam Docs',
     'Revision Mocks',
-    'Chapter Notes',
   ];
 
   const filteredPdfs = useMemo(() => {
@@ -457,10 +455,10 @@ export default function NismHubAndLearnView({
             <div>
               <h2 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <FileText className="w-4 h-4 text-blue-700 dark:text-blue-400" />
-                Official NISM Series-XV Study Vault ({NISM15_OFFICIAL_PDFS.length} Attached PDFs)
+                Official NISM Series-XV Study Vault ({NISM15_OFFICIAL_PDFS.length} Downloadable PDFs)
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Direct access to the Nov-2025 Official Workbook, 40-Formula Sheets, Admit/Score Card samples, Revision Mocks 1–6 &amp; Chapter Notes
+                Direct access to the 40-Formula Master Sheet, Sample Admit &amp; Score Cards, and Revision Mocks 1–6 (all 15 workbook chapters are built interactively inside Topic Learning)
               </p>
             </div>
             <div className="flex flex-wrap gap-1.5">
@@ -696,7 +694,7 @@ export default function NismHubAndLearnView({
                         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border border-blue-200 dark:border-blue-800 text-blue-700 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-950/50"
                       >
                         <FileText className="w-3.5 h-3.5" />
-                        Chapter PDF
+                        40-Formula Sheet PDF
                         <ExternalLink className="w-3 h-3" />
                       </a>
                     )}
