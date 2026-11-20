@@ -1,15 +1,6 @@
 import { GoogleGenAI } from '@google/genai';
 import { NextRequest, NextResponse } from 'next/server';
 
-const ai = new GoogleGenAI({
-  apiKey: process.env.GEMINI_API_KEY,
-  httpOptions: {
-    headers: {
-      'User-Agent': 'aistudio-build',
-    },
-  },
-});
-
 interface TutorRequestBody {
   message: string;
   mode?: 'explain' | 'numerical' | 'quiz_gen' | 'revision_notes' | 'explain_mistake' | 'recommend_next';
@@ -28,6 +19,15 @@ export async function POST(req: NextRequest) {
         { status: 500 }
       );
     }
+
+    const ai = new GoogleGenAI({
+      apiKey: process.env.GEMINI_API_KEY,
+      httpOptions: {
+        headers: {
+          'User-Agent': 'aistudio-build',
+        },
+      },
+    });
 
     const body = (await req.json()) as TutorRequestBody;
     const message = (body.message || '').trim();

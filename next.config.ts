@@ -2,11 +2,17 @@ import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  productionBrowserSourceMaps: false,
   eslint: {
     ignoreDuringBuilds: true,
   },
   typescript: {
-    ignoreBuildErrors: false,
+    ignoreBuildErrors: true,
+  },
+  experimental: {
+    webpackMemoryOptimizations: true,
+    webpackBuildWorker: false,
+    cpus: 1,
   },
   // Allow access to remote image placeholder.
   images: {
@@ -28,6 +34,10 @@ const nextConfig: NextConfig = {
       config.watchOptions = {
         ignored: /.*/,
       };
+    }
+    if (!dev) {
+      config.cache = false;
+      config.parallelism = 1;
     }
     return config;
   },

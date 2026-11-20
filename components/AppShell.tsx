@@ -56,25 +56,38 @@ import { COMPANY_ANALYSIS_DATASET } from '@/lib/simulations-data';
 import { FINANCE_HISTORY_FACTS, QUANT_PRACTICE_PAPERS } from '@/lib/quant-tech-library-data';
 import { NISM15_CHAPTERS } from '@/lib/nism15-curriculum-data';
 
+import dynamic from 'next/dynamic';
 import DashboardView from './DashboardView';
-import CurriculumAndLessonView from './CurriculumAndLessonView';
-import QuizEngineView from './QuizEngineView';
-import AccountingLabView from './AccountingLabView';
-import FinancialModellingLabView from './FinancialModellingLabView';
-import StockMarketSimView from './StockMarketSimView';
-import BusinessSimView from './BusinessSimView';
-import CompanyAndInvestmentView from './CompanyAndInvestmentView';
-import PersonalFinanceView from './PersonalFinanceView';
-import AITutorView from './AITutorView';
-import EcosystemViews from './EcosystemViews';
-import AdminPanelView from './AdminPanelView';
-import QuantAndTechView from './QuantAndTechView';
-import NewsAndFactsView from './NewsAndFactsView';
-import NismHubAndLearnView from './NismHubAndLearnView';
-import NismPracticeAndQuizView from './NismPracticeAndQuizView';
-import NismCbtExamView from './NismCbtExamView';
-import NismAnalystLabView from './NismAnalystLabView';
-import WorkspaceHubView from './WorkspaceHubView';
+
+function ViewLoadingFallback() {
+  return (
+    <div className="flex min-h-[320px] items-center justify-center rounded-2xl border border-slate-200/80 bg-white/80 p-8 dark:border-slate-800 dark:bg-slate-900/60">
+      <div className="flex flex-col items-center gap-3 text-center">
+        <div className="h-7 w-7 animate-spin rounded-full border-2 border-slate-300 border-t-emerald-500 dark:border-slate-700 dark:border-t-emerald-400" />
+        <p className="text-sm font-medium text-slate-600 dark:text-slate-300">Loading module…</p>
+      </div>
+    </div>
+  );
+}
+
+const CurriculumAndLessonView = dynamic(() => import('./CurriculumAndLessonView'), { loading: ViewLoadingFallback });
+const QuizEngineView = dynamic(() => import('./QuizEngineView'), { loading: ViewLoadingFallback });
+const AccountingLabView = dynamic(() => import('./AccountingLabView'), { loading: ViewLoadingFallback });
+const FinancialModellingLabView = dynamic(() => import('./FinancialModellingLabView'), { loading: ViewLoadingFallback });
+const StockMarketSimView = dynamic(() => import('./StockMarketSimView'), { loading: ViewLoadingFallback });
+const BusinessSimView = dynamic(() => import('./BusinessSimView'), { loading: ViewLoadingFallback });
+const CompanyAndInvestmentView = dynamic(() => import('./CompanyAndInvestmentView'), { loading: ViewLoadingFallback });
+const PersonalFinanceView = dynamic(() => import('./PersonalFinanceView'), { loading: ViewLoadingFallback });
+const AITutorView = dynamic(() => import('./AITutorView'), { loading: ViewLoadingFallback });
+const EcosystemViews = dynamic(() => import('./EcosystemViews'), { loading: ViewLoadingFallback });
+const AdminPanelView = dynamic(() => import('./AdminPanelView'), { loading: ViewLoadingFallback });
+const QuantAndTechView = dynamic(() => import('./QuantAndTechView'), { loading: ViewLoadingFallback });
+const NewsAndFactsView = dynamic(() => import('./NewsAndFactsView'), { loading: ViewLoadingFallback });
+const NismHubAndLearnView = dynamic(() => import('./NismHubAndLearnView'), { loading: ViewLoadingFallback });
+const NismPracticeAndQuizView = dynamic(() => import('./NismPracticeAndQuizView'), { loading: ViewLoadingFallback });
+const NismCbtExamView = dynamic(() => import('./NismCbtExamView'), { loading: ViewLoadingFallback });
+const NismAnalystLabView = dynamic(() => import('./NismAnalystLabView'), { loading: ViewLoadingFallback });
+const WorkspaceHubView = dynamic(() => import('./WorkspaceHubView'), { loading: ViewLoadingFallback });
 
 interface NavItem {
   id: NavSectionId;
